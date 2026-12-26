@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#101218"><title>یادگار امام تبریز | انتخاب سه‌بعدی صندلی</title><meta name="description" content="نمونه تعاملی غیررسمی انتخاب سه‌بعدی صندلی ورزشگاه یادگار امام تبریز"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="brand"><div class="mark"><span></span><span></span><span></span></div><div><b>یادگار</b><small>بلیت ورزشگاه تبریز</small></div></div><div class="header-right"><span class="demo"><i></i> نسخه آزمایشی</span><span class="creator" dir="ltr">Amirix<span>Code</span></span></div></header>
+<main>
+<section class="hero"><div><div class="eyebrow"><span class="redline"></span> تجربه تماشای فوتبال از نزدیک</div><h1>جایگاه تو، <em>هیجان تو.</em></h1><p>ورزشگاه یادگار امام تبریز را بچرخان، صندلی‌ات را انتخاب کن و زمین بازی را از همان زاویه ببین.</p></div><div class="match"><div class="team"><div class="team-shield">T</div><div><strong>تراکتور</strong><small>تیم میزبان</small></div></div><div class="vs">VS</div><div class="team reverse"><div class="team-shield guest">F</div><div><strong>تیم مهمان</strong><small>بازی نمایشی</small></div></div></div></section>
+<div class="experience">
+<section class="viewer" aria-label="مدل سه‌بعدی ورزشگاه">
+  <div class="viewer-top"><div class="view-label"><span class="live-dot"></span><b>مدل سه‌بعدی ورزشگاه</b><small>شبیه‌سازی معماری یادگار امام</small></div><div class="availability-live" aria-label="موجودی آزمایشی صندلی‌ها"><span class="availability-dot" aria-hidden="true"></span><div><strong id="remainingSeats" aria-live="polite">—</strong><span> صندلی آزاد</span><small>موجودی آزمایشی</small></div></div><div class="modes" role="group" aria-label="حالت مشاهده"><button id="orb" class="active">سه‌بعدی</button><button id="top">از بالا</button><button id="pov" disabled>دید صندلی</button></div></div>
+  <div class="stage" id="stage"><canvas id="scene" aria-label="نمای تعاملی ورزشگاه"></canvas><div id="labels" aria-label="بلوک های ورزشگاه"></div><div class="scene-hint" id="sceneHint">برای چرخاندن ورزشگاه بکشید</div><div class="stadium-caption"><b>YADEGAR IMAM TABRIZ</b><span>تبریز • ایران</span></div><div class="tools"><button id="zoomIn" title="بزرگ‌نمایی" aria-label="بزرگ‌نمایی">+</button><button id="zoomOut" title="کوچک‌نمایی" aria-label="کوچک‌نمایی">−</button><button id="reset" title="بازنشانی نما" aria-label="بازنشانی نما">⟳</button></div><button id="povSide" class="pov-side" hidden>دید صندلی‌های کنار</button><button id="stageAction" class="stage-action" hidden>انتخاب صندلی</button><div id="stageMessage" class="stage-message" role="status" hidden></div></div>
+  <div id="nearbyPanel" class="nearby-panel" hidden><div class="nearby-heading"><div><b>صندلی‌های کناری</b><small id="nearbyInfo"></small></div><button id="backToBlock" class="nearby-back">نمای جایگاه</button></div><div id="nearbySeats" class="nearby-seats"></div></div>
+  <div class="viewer-footer"><div class="legend"><span><i class="swatch free"></i>آزاد</span><span><i class="swatch reserved"></i>رزروشده</span><span><i class="swatch chosen"></i>منتخب</span></div><span class="viewer-note">صندلی‌های قابل‌رزرو: طبقه پایین • مدل تقریبی</span></div>
+</section>
+<aside class="booking"><div class="panel-top"><span class="section-kicker">انتخاب صندلی</span><h2>بلیط بازی</h2><div class="steps"><div id="step1" class="step current"><span>۱</span> جایگاه</div><i></i><div id="step2" class="step"><span>۲</span> صندلی</div><i></i><div id="step3" class="step"><span>۳</span> رزرو</div></div></div>
+<div class="section" id="blocksSection"><div class="section-title"><h3>بلوک تماشاگران</h3><span id="blockState">انتخاب کنید</span></div><div class="block-list" id="blocks"></div><p class="tiny">بلوک را انتخاب کنید؛ سپس روی صندلی سبز مدل سه‌بعدی بزنید.</p></div>
+<div class="section seat-section"><div class="section-title"><h3>صندلی موردنظر</h3><span id="rowState">ابتدا بلوک را انتخاب کنید</span></div><div class="row-control"><label for="row">ردیف</label><select id="row" disabled><option>—</option></select></div><div class="seats" id="seats"><span class="empty-seats">پس از انتخاب بلوک، صندلی‌ها نمایش داده می‌شوند.</span></div><div class="seat-legend"><span><i></i> آزاد</span><span><i class="unavailable"></i> رزروشده</span><span><i class="selected"></i> منتخب</span></div></div>
+<div class="summary"><div><span>انتخاب شما</span><b id="selection">هنوز انتخاب نشده</b></div><div class="amount"><strong id="price">—</strong><small>تومان</small></div></div>
+<button class="primary" id="reserve" disabled>رزرو آزمایشی صندلی <span>✓</span></button><button class="secondary" id="peek" disabled>مشاهده دید از صندلی</button><p class="disclaimer">این سایت نمونه‌کار غیررسمی است؛ خرید و رزرو واقعی انجام نمی‌شود.</p>
+</aside>
+</div>
+<footer><span>استادیوم یادگار امام • تبریز</span><span dir="ltr">Design &amp; Development — AmirixCode</span></footer>
+</main>
+<dialog id="confirmation"><div class="check">✓</div><h2>صندلی شما ثبت شد</h2><p>رزرو نمایشی با موفقیت انجام شد. این بلیت معتبر مسابقه نیست.</p><div id="ticket"></div><button id="closeDialog" class="primary">بازگشت به ورزشگاه</button></dialog>
+<script src="demo.js"></script>
+</body></html>
