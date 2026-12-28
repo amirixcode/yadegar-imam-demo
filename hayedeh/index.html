@@ -1,10 +1,169 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>هایده | صدایی که ماند</title>
-<style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#0b0706}iframe{display:block;width:100%;height:100%;border:0}</style>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="یادبود سینمایی و تعاملی بانو هایده؛ روایت زندگی، صدا و میراث هنری یکی از نام‌آورترین خوانندگان ایران.">
+<meta name="theme-color" content="#100c0b"><title>هایده | صدایی که ماند</title>
+<link rel="preload" href="assets/stage.webp" as="image"><link rel="preload" href="assets/Vazirmatn.ttf" as="font" type="font/ttf" crossorigin><link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="style.css?v=5">
 </head>
-<body><iframe src="https://hayedeh-eternal-voice.amir5082reza-r.chatgpt.site/" title="هایده | صدایی که ماند" allow="autoplay; fullscreen"></iframe></body>
-</html>
+<body>
+<div class="sitePreloader" id="sitePreloader" role="status" aria-live="polite" aria-label="در حال آماده‌سازی سایت">
+<div class="preloaderGlow preloaderGlowOne"></div><div class="preloaderGlow preloaderGlowTwo"></div>
+<div class="preloaderCard">
+<div class="preloaderMark">هـ</div>
+<div class="preloaderKicker">AMIRIXCODE PRESENTS</div>
+<h1>هایده</h1>
+<p class="preloaderTitle">صدایی که ماند</p>
+<div class="preloaderRule"><span></span></div>
+<div class="preloaderMeta"><span id="bootStatus">در حال آماده‌سازی سالن</span><strong id="bootPercent">۰٪</strong></div>
+<div class="preloaderBar"><span id="bootBar"></span></div>
+<button class="preloaderEnter" id="enterConcert" type="button" disabled><span class="playIcon"></span><span>ورود به کنسرت خاطره</span><small>شروع تجربهٔ تعاملی هایده</small></button>
+<small class="preloaderHint">صدا و تصویر در حال آماده‌سازی برای یک ورود روان</small>
+</div>
+</div>
+<a class="skip" href="#story">رفتن به روایت زندگی</a>
+<div class="progress" id="progress"></div>
+<header class="header" id="header">
+<a class="brand" href="#home" aria-label="هایده، صفحه آغازین"><span class="brandMark">هـ</span><span>هایده<small>H A Y E D E H</small></span></a>
+<button class="navToggle" id="navToggle" aria-expanded="false" aria-label="باز کردن منو"><i></i><i></i></button>
+<nav id="nav" aria-label="بخش‌های یادبود">
+<a href="#home" class="active">آغاز</a><a href="#story">زندگی</a><a href="#voice">صدا</a><a href="#works">آثار</a><a href="#farewell">یادبود</a>
+</nav>
+<button class="headerSound" data-sound-toggle aria-label="فعال کردن موسیقی"><span class="soundWave"><i></i><i></i><i></i><i></i><i></i></span><span class="soundText">فعال کردن صدا</span></button>
+</header>
+<main>
+<section class="hero scene" id="home" data-scene="home" aria-label="صحنه آغازین">
+<div class="stageScene" id="stageScene" aria-hidden="true">
+<div class="stagePhoto"></div><div class="stagePhotoAlt"></div><div class="stageGlow"></div><div class="stage3dViewport" id="stage3dViewport"><canvas id="stage3dCanvas" aria-label="صحنهٔ نمایشی سه‌بعدی"></canvas></div>
+<div class="beam beam1"></div><div class="beam beam2"></div><div class="beam beam3"></div>
+<div class="curtain curtainL"></div><div class="curtain curtainR"></div>
+<canvas id="dust"></canvas><div class="stageShade"></div>
+</div>
+<button class="heroFace" id="heroFace" aria-label="دیدن نمای دوم چهره هایده" aria-pressed="false"><span>نمای دیگر <i>✦</i></span></button>
+<div class="stage3dDrag" id="stage3dDrag" tabindex="0" role="application" aria-label="با انگشت یا موس در هر جهت بکشید؛ با دو انگشت زوم کنید"></div>
+<div class="stage3dControls" id="stage3dControls"><div class="stage3dHint"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M9 5l3-3 3 3M5 9l-3 3 3 3M9 19l3 3 3-3M19 9l3 3-3 3"/></svg><span>به اطراف نگاه کنید<small>انگشت را بکشید · با دو انگشت زوم کنید</small></span></div><button id="stageReset" type="button" aria-label="بازگشت به نمای اصلی" title="بازگشت به نمای اصلی">↻</button></div>
+<div class="theaterBar" id="theaterBar"><button id="leaveTheater" type="button" aria-label="خروج از سالن">خروج از سالن <span>×</span></button><button type="button" class="theaterSound" data-sound-toggle aria-label="موسیقی"><span class="soundWave"><i></i><i></i><i></i><i></i><i></i></span> صدا</button></div>
+<div class="heroInner">
+<div class="heroCopy">
+<div class="eyebrow"><span class="goldLine"></span> یادبود یک صدای جاودانه</div>
+<p class="pretitle">بانو</p>
+<h1>هایده</h1>
+<p class="heroStatement">صدایی که ماند.</p>
+<p class="heroDesc">صداهایی هستند که با گذر زمان خاموش نمی‌شوند؛ در خاطره‌ها، در خانه‌ها و در قلب نسل‌ها دوباره زنده می‌شوند.</p>
+<div class="heroButtons"><button class="goldButton" id="startExperience"><span class="playIcon"></span> ورود به سالن</button><a class="quietLink" href="#story">روایت زندگی <span>↓</span></a></div>
+<div class="heroDates"><span>۱۳۲۱</span><i></i><span>۱۳۶۸</span><small>تهران تا جاودانگی</small></div>
+</div>
+</div>
+<div class="stageCaption">بازآفرینی هنری صحنه با هوش مصنوعی</div>
+<a class="scrollCue" href="#story"><span></span> برای ادامه به پایین بروید</a>
+<span class="heroIndex" aria-hidden="true">HAYEDEH / 1942 — 1990</span>
+</section>
+<section class="intro scene" id="story" data-scene="story">
+<div class="container introGrid">
+<div class="introText reveal">
+<div class="sectionTag"><span></span> زندگی و آغاز</div>
+<h2>از تهران،<br><em>به قلب جهان</em></h2>
+<p class="lead">معصومه دده‌بالا، با نام هنری هایده، در ۲۱ فروردین ۱۳۲۱ در تهران به دنیا آمد. صدای گرم و پرقدرتش، در کنار تسلط بر آواز ایرانی، او را به یکی از برجسته‌ترین خوانندگان سدهٔ بیستم ایران تبدیل کرد.</p>
+<p>هایده نزد استاد علی تجویدی با موسیقی ایرانی آشنا شد و در سال ۱۳۴۷ با اجرای «آزاده» در برنامهٔ گل‌ها به دنیای حرفه‌ای خوانندگی قدم گذاشت. مهستی، خواهر کوچک‌تر او، نیز از چهره‌های محبوب موسیقی ایران بود.</p>
+<div class="lifeFacts"><div><strong>۱۳۴۷</strong><small>آغاز فعالیت حرفه‌ای</small></div><div><strong>۲۰۰</strong><small>نزدیک به ۲۰۰ اثر ضبط‌شده</small></div><div><strong>۲۲</strong><small>حدود ۲۲ سال فعالیت هنری</small></div></div>
+</div>
+<div class="portraitPerspective reveal" id="portraitPerspective">
+<div class="portraitFrame" id="portraitFrame" tabindex="0" role="button" aria-label="تغییر پرتره هنری هایده" aria-pressed="false">
+<div class="portraitBack"></div><div class="portraitFront"><img src="assets/portrait.webp" alt="بازآفرینی هنری سیاه‌وسفید از چهره بانو هایده"><img class="portraitAlt" src="assets/portrait-alt.webp" alt=""></div>
+<div class="portraitShine"></div>
+<div class="portraitLabel"><span>HA YE DEH</span><span>پرترهٔ هنری</span></div>
+</div>
+<div class="portraitHint"><span>✦</span> با لمس یا حرکت نشانگر، چهره را از نمایی دیگر ببینید.</div>
+</div>
+</div>
+</section>
+<section id="gallery3d" class="gallery3d">
+<div class="container galleryHeading reveal"><div class="sectionTag"><span></span> گالری تعاملی</div><h2>از نزدیک، <em>در قاب خاطره</em></h2><p>در فضای سه‌بعدی میان بازآفرینی‌های هنری حرکت کنید.</p></div>
+<div class="galleryViewport" id="galleryViewport">
+<canvas id="galleryCanvas" aria-label="گالری سه‌بعدی سه پرتره"></canvas>
+<div class="galleryFallback"><img src="assets/portrait.webp" alt="پرتره هنری سیاه‌وسفید هایده"><img src="assets/stage.webp" alt="بازآفرینی هنری اجرا روی صحنه"><img src="assets/portrait-alt.webp" alt="پرتره هنری رنگی هایده"></div>
+<div class="galleryOverlay"><div><strong id="galleryCaption">هایده روی صحنه</strong><small>با انگشت بکشید · با دو انگشت زوم کنید</small></div><div class="galleryActions"><button id="galleryPrev" aria-label="پرتره قبلی">‹</button><button id="galleryNext" aria-label="پرتره بعدی">›</button></div></div>
+</div>
+</section>
+<section class="timelineSection scene" id="timeline" data-scene="exile">
+<div class="container">
+<div class="chapterHead reveal"><div class="sectionTag"><span></span> مسیر یک عمر هنر</div><h2>از <em>آزاده</em> تا ماندگاری</h2><p>لحظه‌هایی از زندگی هنرمندی که آواز ایرانی را به جهان برد.</p></div>
+<div class="timeline">
+<article class="event reveal"><div class="timeYear">۱۳۲۱ <small>1942</small></div><div class="timeDot"></div><div class="eventCopy"><h3>تولد در تهران</h3><p>معصومه دده‌بالا در خانواده‌ای علاقه‌مند به موسیقی در تهران چشم به جهان گشود.</p></div></article>
+<article class="event reveal"><div class="timeYear">۱۳۴۷ <small>1968</small></div><div class="timeDot"></div><div class="eventCopy"><h3>نخستین درخشش</h3><p>اجرای «آزاده» با آهنگ علی تجویدی و شعر رهی معیری در برنامهٔ گل‌ها، نقطهٔ عطف آغاز کار حرفه‌ای او بود.</p></div></article>
+<article class="event reveal"><div class="timeYear">دههٔ ۵۰ <small>1970s</small></div><div class="timeDot"></div><div class="eventCopy"><h3>صدای محبوب خانه‌ها</h3><p>با تلفیق توانایی‌های آواز سنتی و ترانه‌های روز، جایگاه خود را در موسیقی مردمی ایران تثبیت کرد.</p></div></article>
+<article class="event reveal"><div class="timeYear">۱۳۵۷–۱۳۶۸</div><div class="timeDot"></div><div class="eventCopy"><h3>دور از وطن</h3><p>پس از ترک ایران، ضبط آثار و اجراهای زنده را در اروپا و آمریکا ادامه داد؛ از جمله اجرا در رویال آلبرت هال لندن.</p></div></article>
+<article class="event reveal"><div class="timeYear">۱۳۶۸ <small>1990</small></div><div class="timeDot last"></div><div class="eventCopy"><h3>پایان زندگی، آغاز میراث</h3><p>۳۰ دی ۱۳۶۸ از دنیا رفت، اما اثر هنری‌اش در خاطرهٔ دوستداران موسیقی ایران زنده ماند.</p></div></article>
+</div>
+</div>
+</section>
+<section id="voice" class="voice scene" data-scene="voice">
+<div class="voiceVisual" aria-hidden="true"><div class="voiceBackdrop"></div><div class="voiceLight"></div><canvas id="voiceCanvas"></canvas></div>
+<div class="container voiceInner reveal">
+<div class="sectionTag"><span></span> هنر آواز</div><h2>وقتی صدا،<br>خودش <em>احساس</em> می‌شود</h2>
+<p>وسعت صوتی، رنگ گرم و بیان عاطفی هایده، در کنار مهارت او در ردیف آواز، امکان پیوند ظرافت موسیقی سنتی با ترانه‌های مردمی را فراهم کرد.</p>
+<div class="frequency" aria-hidden="true"><svg viewBox="0 0 320 50" fill="none"><path d="M0 25H16L22 15L28 35L34 7L42 42L50 22L60 27L72 12L78 37L88 2L96 47L104 16L112 30L123 25L136 7L146 44L155 12L166 37L179 22L187 25L198 9L209 40L220 2L229 47L238 17L248 33L258 25L270 14L278 35L287 19L300 25H320" /></svg></div>
+<button class="outlineButton" data-play-scene="voice"><span class="playIcon"></span><span>همراهی موسیقی با روایت</span></button>
+<small class="voiceNote">پخش با انتخاب شما فعال می‌شود.</small>
+</div>
+<div class="voiceEdge">آواز ایرانی &nbsp; / &nbsp; موسیقی مردمی</div>
+</section>
+<section class="works scene" id="works" data-scene="works">
+<div class="container">
+<div class="chapterHead reveal"><div class="sectionTag"><span></span> آثار ماندگار</div><h2>ترانه‌هایی برای <em>نسل‌ها</em></h2><p>چند نام آشنا از گنجینهٔ موسیقی هایده؛ هر کدام یادآور خاطره‌ای متفاوت.</p></div>
+<div class="recordGrid">
+<div class="recordScene reveal" id="recordScene">
+<div class="turntable3d" id="turntable3d"><canvas id="turntableCanvas" aria-label="گرامافون سه‌بعدی قابل چرخش"></canvas><div class="turntableHint">بکشید تا گرامافون بچرخد · با دو انگشت زوم کنید</div></div><div class="recordStage" id="recordStage">
+<div class="recordShadow"></div>
+<div class="recordSleeve" tabindex="0" role="button" aria-label="تغییر تصویر جلد هنری" aria-pressed="false"><img src="assets/portrait.webp" alt="طرح هنری جلد صفحه"><img class="sleeveAlt" src="assets/portrait-alt.webp" alt=""><div class="sleeveTitle">هایده <small>HAYEDEH</small></div></div>
+<div class="recordDisc"><div class="recordGrooves"></div><div class="recordLabel"><img src="assets/portrait-alt.webp" alt=""><span>هایده</span><i></i></div></div>
+</div>
+<div class="recordControls"><button id="recordPlay" aria-label="پخش یا توقف"><span class="playIcon"></span></button><div><strong id="recordTitle">آهنگ را انتخاب کنید</strong><small id="recordSubtitle">صفحهٔ یادبود</small></div></div>
+</div>
+<div class="trackList reveal">
+<div class="trackHead"><span>نام اثر</span><span>انتخاب</span></div>
+<button class="track" data-track="azadeh"><span class="trackIcon">♫</span><span class="trackText"><strong>آزاده</strong><small>آغاز یک دوران</small></span><span class="trackPlay"><i class="playIcon"></i></span></button>
+<button class="track" data-track="soghati"><span class="trackIcon">♫</span><span class="trackText"><strong>سوغاتی</strong><small>خاطره‌های ماندگار</small></span><span class="trackPlay"><i class="playIcon"></i></span></button>
+<button class="track" data-track="shab"><span class="trackIcon">♫</span><span class="trackText"><strong>شب عشق</strong><small>عاطفه و عاشقانه</small></span><span class="trackPlay"><i class="playIcon"></i></span></button>
+<button class="track" data-track="bahar"><span class="trackIcon">♫</span><span class="trackText"><strong>بهار بهار</strong><small>یاد وطن</small></span><span class="trackPlay"><i class="playIcon"></i></span></button>
+<button class="track" data-track="eykhoda"><span class="trackIcon">♫</span><span class="trackText"><strong>ای خدا</strong><small>یادبود</small></span><span class="trackPlay"><i class="playIcon"></i></span></button>
+<div class="trackFoot"><button id="openAudio" class="quietLink">افزودن فایل شخصی موسیقی <span>＋</span></button><a href="https://play.radiojavan.com/artist/Hayedeh" rel="noopener noreferrer" target="_blank">مشاهدهٔ آثار در رادیو جوان</a></div>
+</div>
+</div>
+</div>
+</section>
+<section class="farewell scene" id="farewell" data-scene="farewell">
+<div class="farewellPhoto" aria-hidden="true"></div><div class="farewellGlow" aria-hidden="true"></div>
+<div class="memorialContent reveal">
+<div class="memorialIcon" aria-hidden="true"><span></span></div>
+<div class="sectionTag"><span></span> در یاد ما</div>
+<h2>آخرین سکوت،<br><em>آغاز جاودانگی</em></h2>
+<div class="deathDate">۳۰ دی ۱۳۶۸</div><div class="deathEnglish">20 JANUARY 1990</div>
+<p>هایده در ۴۷ سالگی، در کالیفرنیا، بر اثر حملهٔ قلبی درگذشت. اما صدا و آثارش همچنان بخشی از حافظهٔ فرهنگی ایرانیان است.</p>
+<p class="tributeLine">یادش جاودان، صدایش ماندگار.</p>
+<button class="goldButton" data-play-scene="farewell"><span class="playIcon"></span> موسیقی یادبود</button>
+</div>
+<div class="memorialCaption">تصویر، بازآفرینی هنری است.</div>
+</section>
+</main>
+<footer><div><a class="footerTitle" href="#home">هایده</a><p>یادبود غیررسمی و مستقل بانو هایده<br>با احترام به هنرمند و صاحبان حقوق آثار</p></div><div class="footerLinks"><a href="https://www.iranicaonline.org/articles/hayeda/" rel="noopener noreferrer" target="_blank">منبع زندگی‌نامه: ایرانیکا</a><a href="https://hayedehdocumentary.com/en-synopsis-57-hayedeh-at-a-glance-html/" rel="noopener noreferrer" target="_blank">مستند زندگی هایده</a><a href="#home">بازگشت به آغاز ↑</a></div><div class="footerCredit"><span>CREATED BY</span><a class="creatorName" href="https://amirixcode.ir" rel="noopener noreferrer" target="_blank">AMIRREZA SEYED RAHMANI</a><small class="creatorBrand">AMIRIXCODE · CREATIVE DEVELOPER</small><a class="creatorSite" href="https://amirixcode.ir" rel="noopener noreferrer" target="_blank">amirixcode.ir</a></div></footer>
+<div class="audioDock" id="audioDock" aria-label="کنترل موسیقی">
+<button class="dockPlay" data-sound-toggle aria-label="پخش یا توقف موسیقی"><span class="playIcon"></span></button>
+<div class="dockTrack"><strong id="dockTitle">موسیقی یادبود</strong><small id="dockSub">موسیقی بی‌کلام اختصاصی</small></div>
+<div class="dockVisual"><span class="soundWave"><i></i><i></i><i></i><i></i><i></i></span></div>
+<input class="seek" id="seek" type="range" min="0" max="1000" value="0" aria-label="موقعیت پخش">
+<button class="dockMore" id="dockSettings" aria-label="تنظیمات موسیقی">•••</button>
+</div>
+<audio id="audio" preload="metadata" playsinline></audio>
+<audio id="audioNext" preload="metadata" playsinline></audio>
+<dialog id="audioDialog">
+<div class="dialogHead"><div><div class="sectionTag"><span></span> شنیدن روایت</div><h2>تنظیمات موسیقی</h2></div><button id="closeDialog" class="closeButton" aria-label="بستن">×</button></div>
+<p>تا زمان افزودن فایل‌های مجاز، موسیقی بی‌کلام اختصاصیِ یادبود پخش می‌شود. فایل‌هایی که انتخاب می‌کنید تنها در مرورگر خودتان پخش می‌شوند و به سرور ارسال نمی‌گردند.</p>
+<div class="uploadRows" id="uploadRows"></div>
+<label class="switchRow"><input type="checkbox" id="autoMusic" checked><span>تغییر نرم آهنگ همزمان با پیمایش بخش‌ها</span></label>
+<label class="volumeRow">بلندی صدا <input type="range" min="0" max="1" step=".01" value=".65" id="volume"></label>
+</dialog>
+<div id="toast" class="toast" role="status"></div>
+<script src="script.js?v=5" defer></script>
+<script type="module" src="three-scenes.mjs?v=5"></script>
+</body></html>
